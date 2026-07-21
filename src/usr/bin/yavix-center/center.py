@@ -33,9 +33,9 @@ class MainWindow(Gtk.ApplicationWindow):
         self.productivity_page = ProductivityPage()
         self.theme_page = ThemePage()
 
-        self.stack.add_named(self.updater_page, "updater")      
-        self.stack.add_named(self.cleaner_page, "cleaner")  
-        self.stack.add_named(self.driver_page, "driver")
+        self.stack.add_named(self.updater_page, "updater_page")      
+        self.stack.add_named(self.cleaner_page, "cleaner_page")  
+        self.stack.add_named(self.driver_page, "driver_page")
         self.stack.add_named(self.productivity_page, "productivity_page")
         self.stack.add_named(self.theme_page, "theme_page")
         self.stack.add_named(self.main_page, "main_page")
@@ -61,16 +61,16 @@ class MainWindow(Gtk.ApplicationWindow):
         self.stack.set_visible_child_name("main_page")
     
     def show_updater_page(self, button):
-        self.stack.set_visible_child_name("updater")
+        self.stack.set_visible_child_name("updater_page")
         
     def show_cleaner_page(self, button):
-        self.stack.set_visible_child_name("cleaner")
+        self.stack.set_visible_child_name("cleaner_page")
         
     def show_driver_page(self, button):
-        self.stack.set_visible_child_name("driver")
+        self.stack.set_visible_child_name("driver_page")
         
     def show_productivity_page(self, button):
-        self.stack.set_visible_child_name("productivity_mode")
+        self.stack.set_visible_child_name("productivity_page")
 
     def show_theme_page(self, button):
         self.stack.set_visible_child_name("theme_page")
