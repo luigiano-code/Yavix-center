@@ -1,6 +1,6 @@
 pkgname=yavix-center
-pkgver=2.0
-pkgrel=3
+pkgver=2.1
+pkgrel=4
 pkgdesc="Yavix center"
 arch=('x86_64')
 license=('GPL-3.0')
